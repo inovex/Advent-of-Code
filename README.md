@@ -16,3 +16,8 @@ We collect solutions to the [Advent of Code](https://adventofcode.com/) here.
 
 1. [Rust](https://github.com/migerh/aoc-2026/blob/main/src/day01/mod.rs) by [migerh]
 2. [Kotlin](https://github.com/jschamburger/advent-of-code-2026/blob/main/src/Day01.kt) by [jschamburger]
+
+
+
+[migerh]: https://github.com/migerh
+[jschamburger]: https://github.com/jschamburger
