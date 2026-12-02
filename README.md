@@ -12,6 +12,11 @@ We collect solutions to the [Advent of Code](https://adventofcode.com/) here.
 ## Solutions for the [Advent of Code 2026](https://adventofcode.com/2026)
 
 
+### [Day 2](https://adventofcode.com/2026/day/2)
+
+1. [Rust](https://github.com/migerh/aoc-2026/blob/main/src/day02/mod.rs) by [migerh]
+
+
 ### [Day 1](https://adventofcode.com/2026/day/1)
 
 1. [Rust](https://github.com/migerh/aoc-2026/blob/main/src/day01/mod.rs) by [migerh]
