@@ -15,7 +15,7 @@ We collect solutions to the [Advent of Code](https://adventofcode.com/) here.
 ### [Day 2](https://adventofcode.com/2026/day/2)
 
 1. [Rust](https://github.com/migerh/aoc-2026/blob/main/src/day02/mod.rs) by [migerh]
-
+2. [Kotlin](https://github.com/jschamburger/advent-of-code-2026/blob/main/src/Day02.kt) by [jschamburger]
 
 ### [Day 1](https://adventofcode.com/2026/day/1)
 
