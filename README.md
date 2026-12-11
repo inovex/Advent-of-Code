@@ -11,6 +11,10 @@ We collect solutions to the [Advent of Code](https://adventofcode.com/) here.
 
 ## Solutions for the [Advent of Code 2026](https://adventofcode.com/2026)
 
+### [Day 6](https://adventofcode.com/2026/day/6)
+
+1. [Kotlin](https://github.com/jschamburger/advent-of-code-2026/blob/main/src/Day06.kt) by [jschamburger]
+
 ### [Day 5](https://adventofcode.com/2026/day/5)
 
 1. [Kotlin](https://github.com/jschamburger/advent-of-code-2026/blob/main/src/Day05.kt) by [jschamburger]
